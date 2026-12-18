@@ -1,5 +1,8 @@
 # darwin
 
+[![CI](https://github.com/alliecatowo/claude-code-darwin/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/claude-code-darwin/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 A self-improving coding-agent harness — MiMo-Code's feature set (reference spec:
 [docs/SPEC.md](docs/SPEC.md)) re-implemented as a plugin, first for **opencode** v1, then for
 **Claude Code**. Not a fork: 100% feature parity via plugin APIs where possible, with documented
@@ -44,3 +47,7 @@ bun test packages/core     # unit tests (store, memory, scheduler, goal, economi
 
 `packages/core` uses `bun:sqlite`, so tests need Bun; CI runs both commands on every push and pull
 request. Agents working in this repo: see [`.opencode/`](.opencode) and [docs/PLAN.md](docs/PLAN.md).
+
+## License
+
+[MIT](LICENSE) (c) 2026 Allison Coleman
