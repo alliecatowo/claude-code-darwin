@@ -5,6 +5,11 @@ name: Dependabot auto-merge
 # rulesets (required review, plus required checks where configured). Major updates
 # are labelled and left for a human. This job never checks out or runs code from
 # the PR, it only reads Dependabot's metadata.
+#
+# Dependabot-triggered `pull_request` runs get a read-only GITHUB_TOKEN by
+# default; the `permissions` block below raises it (GitHub docs, "Dependabot on
+# GitHub Actions"). This workflow deliberately does not approve: the required
+# approval comes from ApprovaBot, which reviews every PR automatically.
 on:
   pull_request:
     types: [opened, synchronize, reopened]
