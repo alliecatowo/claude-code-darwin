@@ -2,7 +2,9 @@
   "name": "darwin",
   "license": "MIT",
   "private": true,
-  "workspaces": ["packages/*"],
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "bun test packages/core"
@@ -10,5 +12,8 @@
   "devDependencies": {
     "typescript": "^7.0.2",
     "@types/node": "^26"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.1"
   }
 }
