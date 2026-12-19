@@ -11,6 +11,7 @@ name: Dependabot auto-merge
 # GitHub Actions", "Changing GITHUB_TOKEN permissions":
 # https://docs.github.com/en/code-security/reference/supply-chain-security/troubleshoot-dependabot/dependabot-on-actions). This workflow deliberately does not approve: the required
 # approval comes from ApprovaBot, which reviews every PR automatically.
+# Observed working: alliecatowo/jupyterlite-web-mcp#135 (auto-merge enabled by github-actions on a Dependabot PR).
 on:
   pull_request:
     types: [opened, synchronize, reopened]
